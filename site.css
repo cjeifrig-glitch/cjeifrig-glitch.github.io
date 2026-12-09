@@ -220,3 +220,9 @@ dialog.lb button{all:unset;cursor:pointer;position:absolute;right:-6px;top:-48px
 @media(min-width:2400px){html{zoom:1.5}}
 @page{size:letter;margin:.45in .5in}
 @media print{header,footer,.btns,.noprint{display:none!important}body{font-size:10px;line-height:1.38}.wrap{padding:0;max-width:none}.cv{padding:0}.cvh{padding-bottom:8px;margin-bottom:0}.cvh h1{font-size:24px}.cvh p{margin-top:4px;font-size:10px}.cvid img{width:52px}.cvs{grid-template-columns:1.7fr 8fr;padding:7px 0;gap:4px 18px;break-inside:avoid}.cvs>h2{font-size:9.5px;padding-top:2px}.ent+.ent{margin-top:6px}.ent h3{font-size:10.5px}.ent .when{font-size:9.5px}.ent .r{font-size:9.5px;margin:0 0 2px}.ent li,.ent p{font-size:9.6px;line-height:1.38;margin:0}.ent ul{padding-left:12px}}
+/* ventures image pairs (12/9) */
+.vmedia .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.vmedia .tile+.pair{margin-top:10px}
+.vmedia .pair .tile{aspect-ratio:3/4}
+.vmedia .pair.sq .tile{aspect-ratio:1}
+.vmedia .pair .tf figcaption{font-size:13px}
