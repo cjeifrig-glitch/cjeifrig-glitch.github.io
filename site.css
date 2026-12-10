@@ -286,3 +286,6 @@ dialog.lb button{all:unset;cursor:pointer;position:absolute;right:-6px;top:-48px
   .pg-feature{grid-template-columns:minmax(0,1fr)}
   .pg-4{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+.vmedia .pair.ai{grid-template-columns:minmax(0,2.85fr) minmax(0,1fr);margin-top:10px}
+.vmedia .pair.ai .tile{aspect-ratio:auto;height:100%}
+.vmedia .pair.ai .tile:first-child{aspect-ratio:16/10}
